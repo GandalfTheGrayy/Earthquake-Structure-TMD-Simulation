@@ -1,0 +1,23 @@
+# MATLAB specific gitignore files
+*.asv
+*.mlx.dep
+*.slxc
+*.p
+*.mex*
+*.mat.bak
+
+# Simulink compile outputs
+slprj/
+sfprj/
+codegen/
+homework_model.slxc
+
+# Unrelated copied directory (ignored)
+ingilizce kurs/
+
+# Excel temporary lock files
+~$*
+*.tmp
+
+# Log files
+*.log
